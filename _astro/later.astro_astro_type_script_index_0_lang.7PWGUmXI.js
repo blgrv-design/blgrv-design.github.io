@@ -1,0 +1,1 @@
+import{t as e}from"./load-can.Cy1eBBuG.js";e(document.querySelector(`.case-hero`));
