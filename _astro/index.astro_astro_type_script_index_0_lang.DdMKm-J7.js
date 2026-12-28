@@ -1,0 +1,1 @@
+import"./worlds.B9UdcNdh.js";import{t as e}from"./load-can.b4p2OMyk.js";e(document.querySelector(`#later`));
