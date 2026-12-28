@@ -1,0 +1,1 @@
+import"./worlds.B9UdcNdh.js";import"./load-beans.B7f7FZrx.js";import{t as e}from"./load-can.DBpUF9Gh.js";e(document.querySelector(`#later`));

@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/can.CaxD0mvm.js","_astro/three.module.BZfZeSZT.js","_astro/RoomEnvironment.Cc9bMstG.js"])))=>i.map(i=>d[i]);
-import{n}from"./preload-helper.C6Vm2uMQ.js";function t(t){new IntersectionObserver(([t],e)=>{t.isIntersecting&&(e.disconnect(),n(()=>import(`./can.CaxD0mvm.js`).then(()=>()=>document.body.classList.add(`can-ready`)),__vite__mapDeps([0,1,2])).catch(()=>{}))},{rootMargin:`150% 0px`}).observe(t)}export{t};

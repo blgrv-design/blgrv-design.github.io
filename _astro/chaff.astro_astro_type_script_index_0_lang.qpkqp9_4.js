@@ -1,0 +1,1 @@
+import"./worlds.B9UdcNdh.js";import"./load-beans.B7f7FZrx.js";
